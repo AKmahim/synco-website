@@ -25,6 +25,16 @@ $$('a', navLinks).forEach((a) => a.addEventListener('click', () => {
   menuBtn.setAttribute('aria-expanded', 'false');
 }));
 
+const githubMenu = $('.nav-github');
+document.addEventListener('click', (event) => {
+  if (githubMenu.open && !githubMenu.contains(event.target)) githubMenu.open = false;
+});
+githubMenu.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || !githubMenu.open) return;
+  githubMenu.open = false;
+  $('summary', githubMenu).focus();
+});
+
 $('#year').textContent = new Date().getFullYear();
 
 // ============================================================ reveal on scroll

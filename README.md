@@ -11,7 +11,8 @@
 
 <p align="center">
   <a href="https://synco.website">Live site</a> ·
-  <a href="https://github.com/AKmahim/synco-desktop">Synco on GitHub</a> ·
+  <a href="https://github.com/AKmahim/synco-desktop">Desktop on GitHub</a> ·
+  <a href="https://github.com/AKmahim/synco-android">Android on GitHub</a> ·
   <a href="https://github.com/AKmahim/synco-desktop/releases/latest">Latest release</a>
 </p>
 
@@ -44,7 +45,7 @@ The page is one scrolling document. Each section has an `id`, so it can be linke
 
 | Section | `id` | What it does |
 |---|---|---|
-| Navigation | `nav` | Fixed bar. It turns frosted once you scroll and becomes a menu button below 860 px. Shows the GitHub star count. |
+| Navigation | `nav` | Fixed bar that turns frosted as you scroll. Page links move into a mobile menu at 860 px. The GitHub menu links to Desktop and Android and shows each repository's star count. |
 | Hero | `top` | Headline, a download button for the visitor's own device, "Watch the film", and the **interactive trackpad demo**. |
 | Platforms strip | — | Android, iPhone & iPad, macOS, Windows, Wi-Fi, Bluetooth LE. |
 | Features | `features` | Seven tabs (Trackpad, Media, Apps, Web browser, Keyboard, Power, Clipboard). Each shows a real app screenshot in a phone frame, and the tabs cycle on their own. Four extra feature cards follow. |
@@ -54,7 +55,7 @@ The page is one scrolling document. Each section has an `id`, so it can be linke
 | Download | `download` | Cards for Android, iPhone & iPad, macOS and Windows, with live file links and sizes and first-launch help. The visitor's device is highlighted. |
 | Open source | `open-source` | The four Synco repositories with live star counts, how to contribute, and links to issues and the protocol. |
 | FAQ | `faq` | Seven questions in expandable panels. |
-| Final call to action | — | Logo, tagline, download and GitHub buttons. |
+| Final call to action | — | Logo, tagline, download and GitHub buttons for Desktop and Android. |
 | Footer | — | Links and copyright. |
 
 ## Quick start
@@ -216,7 +217,7 @@ Elements with the `reveal` class fade, rise and un-blur into view once, when the
 
 ### Text
 
-All copy is in `index.html`; edit it directly. Keep claims in line with the apps' real behaviour. The source of truth is the [main README](https://github.com/AKmahim/synco-desktop#features).
+All copy is in `index.html`. Check product details against the [Desktop feature overview](https://github.com/AKmahim/synco-desktop#features) and the [Android remote guide](https://github.com/AKmahim/synco-android#using-the-remote).
 
 ### Colours and fonts
 
@@ -385,4 +386,4 @@ Improvements are welcome: copy fixes, translations, accessibility, performance, 
 3. Go through the [testing checklist](#testing-checklist).
 4. Open a pull request with a short description and, for visual changes, a screenshot.
 
-To report a problem with Synco itself rather than this website, open an issue on [synco-desktop](https://github.com/AKmahim/synco-desktop/issues).
+Report app problems in [Desktop issues](https://github.com/AKmahim/synco-desktop/issues) or [Android issues](https://github.com/AKmahim/synco-android/issues).

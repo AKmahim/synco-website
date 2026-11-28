@@ -90,11 +90,18 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .nav-links a { padding: 8px 12px; border-radius: 8px; font-size: 15px; font-weight: 500; color: #C9CBD0; transition: color .2s, background .2s; }
 .nav-links a:hover { color: var(--text); background: rgba(255, 255, 255, .05); }
 .nav-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
-.gh-btn { display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 12px; border: 1px solid var(--border-2); border-radius: 9px; font-size: 14px; font-weight: 600; transition: border-color .2s, background .2s; }
-.gh-btn:hover { border-color: #55585e; background: rgba(255, 255, 255, .05); }
+.nav-github { position: relative; }
+.gh-btn { display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 12px; border: 1px solid var(--border-2); border-radius: 9px; font-size: 14px; font-weight: 600; cursor: pointer; list-style: none; transition: border-color .2s, background .2s; }
+.gh-btn::-webkit-details-marker { display: none; }
+.gh-btn:hover, .nav-github[open] .gh-btn { border-color: #55585e; background: rgba(255, 255, 255, .05); }
 .gh-btn svg { width: 17px; height: 17px; fill: currentColor; }
-.gh-btn b:empty, .stars:has(span:empty) { display: none; }
-.gh-btn b { font: 500 13px var(--f-mono); padding-left: 9px; border-left: 1px solid var(--border-2); color: var(--muted); }
+.gh-btn::after { content: ''; width: 6px; height: 6px; border: solid currentColor; border-width: 0 1px 1px 0; transform: translateY(-2px) rotate(45deg); }
+.nav-github[open] .gh-btn::after { transform: translateY(2px) rotate(225deg); }
+.github-links { position: absolute; top: calc(100% + 8px); right: 0; min-width: 164px; padding: 4px; border: 1px solid var(--border-2); border-radius: 9px; background: var(--surface); box-shadow: 0 8px 24px rgba(0, 0, 0, .35); }
+.github-links a { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 10px; border-radius: 6px; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.github-links a:hover { background: var(--surface-2); }
+.github-links b:empty, .stars:has(span:empty) { display: none; }
+.github-links b { font: 500 13px var(--f-mono); color: var(--muted); }
 .menu-btn { display: none; width: 40px; height: 40px; border-radius: 9px; border: 1px solid var(--border-2); position: relative; }
 .menu-btn span { position: absolute; left: 11px; right: 11px; height: 2px; background: var(--text); border-radius: 2px; transition: transform .25s var(--ease); }
 .menu-btn span:first-child { top: 15px; } .menu-btn span:last-child { top: 23px; }
