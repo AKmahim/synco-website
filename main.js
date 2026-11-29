@@ -80,8 +80,12 @@ $$('.reveal').forEach((el, i) => {
   };
 
   // ---- player
+  const video = $('#player-video');
   let playing = false, played = 22, lastT = 0;
-  const setPlaying = (on) => { playing = on; player.classList.toggle('playing', on); };
+  const setPlaying = (on) => {
+    playing = on; player.classList.toggle('playing', on);
+    if (on) video.play().catch(() => {}); else video.pause();
+  };
   const loop = (t) => {
     if (playing && lastT) {
       played = (played + (t - lastT) / 600) % 100;

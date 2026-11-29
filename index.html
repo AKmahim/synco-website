@@ -1,6 +1,12 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5S9WJQ2W"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Synco — Your computer, in your hand</title>
@@ -18,12 +24,10 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Manrope:wght@700;800&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Manrope:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="grain" aria-hidden="true"></div>
-
 <!-- ============================================================== nav -->
 <header class="nav" id="nav">
   <div class="wrap nav-inner">
@@ -59,11 +63,9 @@
   <div class="glow glow-a" aria-hidden="true"></div>
   <div class="glow glow-b" aria-hidden="true"></div>
   <div class="wrap hero-copy">
-    <a class="pill reveal" href="#open-source">
-      <i></i><span>Free &amp; open source</span><span class="pill-sep"></span><span class="mono" data-version>v1.0.0</span>
-    </a>
-    <h1 class="display reveal">Your computer,<br><span class="lime">in your hand.</span></h1>
-    <p class="lead reveal">Synco turns your phone into a trackpad, keyboard and remote for your Mac or Windows PC — over Wi-Fi or Bluetooth. No accounts, no cloud.</p>
+    <a class="release reveal" href="#open-source">Free and open source · <span class="mono" data-version>v1.0.0</span></a>
+    <h1 class="display reveal">Your computer,<br><span class="lime">in your hand</span></h1>
+    <p class="lead reveal">Synco turns your phone into a trackpad, keyboard and remote for your Mac or Windows PC, over Wi-Fi or Bluetooth. No accounts, no cloud.</p>
     <div class="cta-row reveal">
       <a class="btn btn-primary btn-lg" id="hero-download" href="#download">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
@@ -90,9 +92,8 @@
         <div class="win player" id="player">
           <div class="tb"><b></b><b></b><b></b><span>Product Tour.mp4</span></div>
           <div class="screen-vid" data-hit="play">
-            <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+            <video id="player-video" muted loop playsinline preload="none" poster="media/demo-poster.jpg" tabindex="-1" aria-hidden="true"><source src="media/film-preview.mp4" type="video/mp4"></video>
             <div class="big-play" data-hit="play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></div>
-            <span class="vid-title">Episode 1</span>
           </div>
           <div class="controls">
             <button class="ctl" data-hit="play" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" class="i-play"><path d="M8 5.5v13l11-6.5z"/></svg><svg viewBox="0 0 24 24" class="i-pause"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
@@ -134,7 +135,7 @@
         </div>
       </div>
 
-      <div class="demo-hint" id="demo-hint"><span class="dot"></span>Try it — drag on the phone's trackpad, tap to click</div>
+      <div class="demo-hint" id="demo-hint">Try it: drag on the phone's trackpad, tap to click</div>
     </div>
   </div>
 </section>
@@ -142,13 +143,13 @@
 <!-- ============================================================== platforms strip -->
 <section class="strip">
   <div class="wrap strip-inner reveal">
-    <span class="mono muted">Works with</span>
-    <span class="chip"><i></i>Android</span>
-    <span class="chip"><i></i>iPhone &amp; iPad</span>
-    <span class="chip"><i></i>macOS</span>
-    <span class="chip"><i></i>Windows</span>
-    <span class="chip"><i></i>Wi-Fi</span>
-    <span class="chip"><i></i>Bluetooth LE</span>
+    <span class="muted">Works with</span>
+    <span>Android</span>
+    <span>iPhone &amp; iPad</span>
+    <span>macOS</span>
+    <span>Windows</span>
+    <span>Wi-Fi</span>
+    <span>Bluetooth LE</span>
   </div>
 </section>
 
@@ -157,8 +158,8 @@
   <div class="wrap">
     <div class="section-head reveal">
       <span class="kicker">Features</span>
-      <h2 class="h2">Everything a remote <span class="lime">should do.</span></h2>
-      <p class="lead">One app on your phone replaces the trackpad, the keyboard and the remote. Tap a feature to see it.</p>
+      <h2 class="h2">Trackpad, keyboard and remote in one app</h2>
+      <p class="lead">Each one is a panel on your phone. Pick one to see it.</p>
     </div>
 
     <div class="features">
@@ -170,7 +171,7 @@
         </button>
         <button class="feature" role="tab" aria-selected="false" data-screen="p_media">
           <span class="f-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z" class="fill"/></svg></span>
-          <span><b>Media</b><small>Play, pause, skip, mute, full screen and volume — from across the room.</small></span>
+          <span><b>Media</b><small>Play, pause, skip, mute, full screen and volume, from across the room.</small></span>
           <i class="f-bar"></i>
         </button>
         <button class="feature" role="tab" aria-selected="false" data-screen="p_apps">
@@ -185,7 +186,7 @@
         </button>
         <button class="feature" role="tab" aria-selected="false" data-screen="p_fn">
           <span class="f-icon"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h.01M11 10h.01M15 10h.01M8 14h8"/></svg></span>
-          <span><b>Keyboard</b><small>Type with your phone's keyboard, plus F1–F12, a numpad and sticky Shift / Ctrl / Cmd / Option.</small></span>
+          <span><b>Keyboard</b><small>Type with your phone's keyboard, plus <kbd>F1</kbd>–<kbd>F12</kbd>, a numpad and sticky <kbd>Shift</kbd> <kbd>Ctrl</kbd> <kbd>Cmd</kbd> <kbd>Option</kbd>.</small></span>
           <i class="f-bar"></i>
         </button>
         <button class="feature" role="tab" aria-selected="false" data-screen="p_power">
@@ -201,7 +202,6 @@
       </div>
 
       <div class="feature-stage reveal">
-        <div class="glow glow-c" aria-hidden="true"></div>
         <div class="phone feature-phone">
           <div class="phone-screen" id="feature-screen">
             <img src="assets/screens/home.webp" alt="" data-name="home" class="on" width="390" height="844">
@@ -217,10 +217,10 @@
     </div>
 
     <div class="mini-grid">
-      <div class="mini reveal"><span class="mono lime">01</span><b>Live window title</b><p>The computer's active app and window appear at the top of the remote.</p></div>
-      <div class="mini reveal"><span class="mono lime">02</span><b>Scroll strip</b><p>A dedicated strip for precise scrolling, plus press-and-hold mouse buttons for dragging.</p></div>
-      <div class="mini reveal"><span class="mono lime">03</span><b>Mac &amp; Windows aware</b><p>Shortcuts map automatically — Cmd on a Mac, Ctrl and the Windows key on a PC.</p></div>
-      <div class="mini reveal"><span class="mono lime">04</span><b>Secure pairing</b><p>A 6-digit connection code per computer, and a Silent Mode that stops advertising.</p></div>
+      <div class="mini reveal"><b>Live window title</b><p>The computer's active app and window appear at the top of the remote.</p></div>
+      <div class="mini reveal"><b>Scroll strip</b><p>A dedicated strip for precise scrolling, plus press-and-hold mouse buttons for dragging.</p></div>
+      <div class="mini reveal"><b>Mac &amp; Windows aware</b><p>Shortcuts map automatically: <kbd>Cmd</kbd> on a Mac, <kbd>Ctrl</kbd> and <kbd>Win</kbd> on a PC.</p></div>
+      <div class="mini reveal"><b>Secure pairing</b><p>A 6-digit connection code per computer, and a Silent Mode that stops advertising.</p></div>
     </div>
   </div>
 </section>
@@ -230,32 +230,32 @@
   <div class="wrap">
     <div class="section-head reveal">
       <span class="kicker">How it works</span>
-      <h2 class="h2">Set up in <span class="lime">under a minute.</span></h2>
+      <h2 class="h2">Set up in under a minute</h2>
     </div>
     <div class="steps">
       <article class="step reveal">
-        <span class="step-n mono">1</span>
+        <kbd class="step-n key">1</kbd>
         <h3>Install on your computer</h3>
         <p>Open Synco on your Mac or Windows PC. It lives quietly in the menu bar or system tray.</p>
         <div class="step-media step-prefs"><img src="assets/screens/prefs_connected.webp" alt="Synco Preferences window with connection code and status" loading="lazy" width="1120" height="1760"></div>
       </article>
       <article class="step reveal">
-        <span class="step-n mono">2</span>
+        <kbd class="step-n key">2</kbd>
         <h3>Pair your phone</h3>
         <p>Scan the QR code, or pick your computer and type its 6-digit code. Android can also pair over Bluetooth.</p>
         <div class="step-media step-prefs qr"><img src="assets/screens/prefs_qr.webp" alt="Pairing QR code shown in Synco Preferences" loading="lazy" width="1120" height="1760"></div>
       </article>
       <article class="step reveal">
-        <span class="step-n mono">3</span>
+        <kbd class="step-n key">3</kbd>
         <h3>Take control</h3>
         <p>Your phone is now the trackpad, keyboard and remote. It reconnects automatically next time.</p>
         <div class="step-media step-phone"><img src="assets/screens/p_media.webp" alt="Synco media controls on a phone" loading="lazy" width="390" height="844"></div>
       </article>
     </div>
     <div class="tech reveal">
-      <div><span class="mono lime">Wi-Fi</span><p>TCP on your local network. Computers are found with Bonjour and a quick subnet scan.</p></div>
-      <div><span class="mono lime">Bluetooth LE</span><p>Android pairs directly with the computer — no shared network needed.</p></div>
-      <div><span class="mono lime">iPhone web app</span><p>No App Store: scan the iPhone QR, then Add to Home Screen. It follows IP changes.</p></div>
+      <div><b>Wi-Fi</b><p>TCP on your local network. Computers are found with Bonjour and a quick subnet scan.</p></div>
+      <div><b>Bluetooth LE</b><p>Android pairs directly with the computer, no shared network needed.</p></div>
+      <div><b>iPhone web app</b><p>No App Store: scan the iPhone QR, then Add to Home Screen. It follows IP changes.</p></div>
     </div>
   </div>
 </section>
@@ -265,7 +265,7 @@
   <div class="wrap">
     <div class="section-head reveal">
       <span class="kicker">The film</span>
-      <h2 class="h2">See Synco <span class="lime">in 70 seconds.</span></h2>
+      <h2 class="h2">See Synco in 70 seconds</h2>
     </div>
     <div class="film reveal">
       <video id="film-video" muted loop playsinline preload="metadata" poster="media/film-poster.jpg">
@@ -284,22 +284,21 @@
   <div class="wrap split">
     <div class="split-copy reveal">
       <span class="kicker">The desktop app</span>
-      <h2 class="h2">One tiny app.<br><span class="lime">Mac &amp; Windows.</span></h2>
-      <p class="lead">Synco runs in your menu bar or system tray and stays out of the way. Its Preferences window has everything in one place.</p>
+      <h2 class="h2">Lives in your menu bar or system tray</h2>
+      <p class="lead">The desktop app for Mac and Windows stays out of the way. Its Preferences window has everything in one place.</p>
       <ul class="ticks">
         <li>Connection code and QR codes for Android and iPhone</li>
         <li>Wi-Fi, Bluetooth and web-app status at a glance</li>
         <li>See and disconnect every connected device</li>
         <li>Launch at login and Silent Mode</li>
       </ul>
-      <div class="chips">
-        <span class="chip"><i></i>Rust + Tauri</span>
-        <span class="chip"><i></i>Universal macOS</span>
-        <span class="chip"><i></i>Menu bar · Tray</span>
+      <div class="tags">
+        <span class="tag">Rust + Tauri</span>
+        <span class="tag">Universal macOS</span>
+        <span class="tag">Menu bar · Tray</span>
       </div>
     </div>
     <div class="split-media reveal">
-      <div class="glow glow-c" aria-hidden="true"></div>
       <div class="mac-win">
         <div class="tb"><b></b><b></b><b></b><span>Synco</span></div>
         <img src="assets/screens/prefs_connected.webp" alt="Synco Preferences window" loading="lazy" width="1120" height="1760">
@@ -313,7 +312,7 @@
   <div class="wrap">
     <div class="section-head reveal">
       <span class="kicker">Download</span>
-      <h2 class="h2">Get Synco <span class="lime">for every device.</span></h2>
+      <h2 class="h2">Get Synco for your computer and phone</h2>
       <p class="lead">Install it on your computer, then on your phone. Everything is free. <span class="mono muted release-line" data-release-line>Latest release v1.0.0</span></p>
     </div>
 
@@ -365,7 +364,7 @@
     </div>
 
     <p class="dl-foot reveal">
-      Linux isn't supported yet — <a class="link" href="https://github.com/AKmahim/synco-desktop/issues" target="_blank" rel="noopener">help us build it</a>.
+      Linux isn't supported yet, <a class="link" href="https://github.com/AKmahim/synco-desktop/issues" target="_blank" rel="noopener">help us build it</a>.
       All files and SHA-256 checksums are on the <a class="link" href="https://github.com/AKmahim/synco-desktop/releases/latest" target="_blank" rel="noopener">releases page</a>.
       The apps aren't signed by Apple or Microsoft yet, so the first launch shows a warning.
     </p>
@@ -377,8 +376,8 @@
   <div class="wrap">
     <div class="section-head reveal">
       <span class="kicker">Open source</span>
-      <h2 class="h2">Built in the open. <span class="lime">Join us.</span></h2>
-      <p class="lead">Every line of Synco is on GitHub. Report a bug, suggest a feature, or send a pull request — contributions of every size are welcome.</p>
+      <h2 class="h2">Every line of Synco is on GitHub</h2>
+      <p class="lead">Report a bug, suggest a feature or send a pull request. Contributions of every size are welcome.</p>
     </div>
 
     <div class="repos">
@@ -405,9 +404,9 @@
     </div>
 
     <div class="contribute reveal">
-      <div class="c-step"><span class="mono lime">01</span><b>Star &amp; fork</b><p>Fork and clone the <a class="link" href="https://github.com/AKmahim/synco-desktop" target="_blank" rel="noopener">Desktop</a> or <a class="link" href="https://github.com/AKmahim/synco-android" target="_blank" rel="noopener">Android</a> repo.</p></div>
-      <div class="c-step"><span class="mono lime">02</span><b>Pick something</b><p>Browse open issues, or open one describing your idea.</p></div>
-      <div class="c-step"><span class="mono lime">03</span><b>Send a pull request</b><p>Keep it focused and describe what you tested.</p></div>
+      <div class="c-step"><span class="mono muted">01</span><b>Star &amp; fork</b><p>Fork and clone the <a class="link" href="https://github.com/AKmahim/synco-desktop" target="_blank" rel="noopener">Desktop</a> or <a class="link" href="https://github.com/AKmahim/synco-android" target="_blank" rel="noopener">Android</a> repo.</p></div>
+      <div class="c-step"><span class="mono muted">02</span><b>Pick something</b><p>Browse open issues, or open one describing your idea.</p></div>
+      <div class="c-step"><span class="mono muted">03</span><b>Send a pull request</b><p>Keep it focused and describe what you tested.</p></div>
       <div class="c-actions">
         <a class="btn btn-ghost" href="https://github.com/AKmahim/synco-desktop/issues" target="_blank" rel="noopener">Desktop issues</a>
         <a class="btn btn-ghost" href="https://github.com/AKmahim/synco-android/issues" target="_blank" rel="noopener">Android issues</a>
@@ -422,7 +421,7 @@
   <div class="wrap narrow">
     <div class="section-head reveal">
       <span class="kicker">FAQ</span>
-      <h2 class="h2">Questions, <span class="lime">answered.</span></h2>
+      <h2 class="h2">Before you install</h2>
     </div>
     <div class="faq reveal">
       <details><summary>Is Synco really free?</summary><p>Yes. There are no accounts, subscriptions or ads. The <a class="link" href="https://github.com/AKmahim/synco-desktop" target="_blank" rel="noopener">Desktop</a> and <a class="link" href="https://github.com/AKmahim/synco-android" target="_blank" rel="noopener">Android</a> source code is on GitHub.</p></details>
@@ -438,14 +437,12 @@
 
 <!-- ============================================================== final CTA -->
 <section class="final">
-  <div class="glow glow-a" aria-hidden="true"></div>
   <div class="wrap final-inner reveal">
     <img src="assets/logo-white.png" alt="Synco" class="final-logo" width="300" height="97" loading="lazy">
-    <h2 class="h2">Your computer, <span class="lime">in your hand.</span></h2>
+    <h2 class="h2">Your computer, in your hand</h2>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="#download" id="final-download">Download Synco</a>
-      <a class="btn btn-ghost btn-lg" href="https://github.com/AKmahim/synco-desktop" target="_blank" rel="noopener">Star Desktop</a>
-      <a class="btn btn-ghost btn-lg" href="https://github.com/AKmahim/synco-android" target="_blank" rel="noopener">Star Android</a>
+      <a class="btn btn-ghost btn-lg" href="#open-source">View the source</a>
     </div>
   </div>
 </section>
