@@ -23,9 +23,8 @@
   <meta property="og:image" content="https://synco.website/assets/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Manrope:wght@600&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/manrope-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 
   <script type="application/ld+json">
@@ -98,10 +97,10 @@
   <div class="glow glow-a" aria-hidden="true"></div>
   <div class="glow glow-b" aria-hidden="true"></div>
   <div class="wrap hero-copy">
-    <a class="release reveal" href="#open-source">Free and open source · <span class="mono" data-version>v1.0.0</span></a>
-    <h1 class="display reveal">Your computer,<br><span class="lime">in your hand</span></h1>
-    <p class="lead reveal">Synco turns your phone into a trackpad, keyboard and remote for your Mac or Windows PC, over Wi-Fi or Bluetooth. No accounts, no cloud.</p>
-    <div class="cta-row reveal">
+    <a class="release" href="#open-source">Free and open source · <span class="mono" data-version>v1.0.0</span></a>
+    <h1 class="display">Your computer,<br><span class="lime">in your hand</span></h1>
+    <p class="lead">Synco turns your phone into a trackpad, keyboard and remote for your Mac or Windows PC, over Wi-Fi or Bluetooth. No accounts, no cloud.</p>
+    <div class="cta-row">
       <a class="btn btn-primary btn-lg" id="hero-download" href="#download">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
         <span id="hero-download-label">Download Synco</span>
@@ -111,12 +110,12 @@
         Watch the film
       </button>
     </div>
-    <p class="hero-note reveal" id="hero-note">Android · iPhone &amp; iPad · macOS · Windows</p>
+    <p class="hero-note" id="hero-note">Android · iPhone &amp; iPad · macOS · Windows</p>
   </div>
 
   <!-- Interactive demo: drag on the phone's trackpad to move the computer's pointer -->
   <div class="wrap">
-    <div class="demo reveal" id="demo">
+    <div class="demo" id="demo">
       <div class="desk" id="desk">
         <div class="menubar">
           <span class="mb-logo"></span><span class="skel w46"></span><span class="skel w30"></span><span class="skel w36"></span>
