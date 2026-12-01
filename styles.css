@@ -258,7 +258,8 @@ kbd, .key {
 .step-media { margin-top: 24px; height: 260px; position: relative; overflow: hidden; }
 .step-media img { position: absolute; left: 50%; transform: translateX(-50%); border-radius: 12px 12px 0 0; border: 1px solid var(--line-2); border-bottom: 0; box-shadow: 0 -8px 40px rgba(0, 0, 0, .4); }
 .step-prefs img { width: 88%; top: 0; }
-.step-phone img { width: 58%; top: 0; border-radius: 24px 24px 0 0; }
+/* Show the media controls (lower half of the screenshot), fading out where the crop cuts the screen */
+.step-phone img { width: 58%; top: auto; bottom: 0; border-radius: 0; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 22%); mask-image: linear-gradient(to bottom, transparent, #000 22%); }
 .step-prefs.qr img { top: -52%; }
 .tech { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 16px; }
 .tech > div { padding: 20px 24px; border: 1px solid var(--line); border-radius: var(--radius); }
@@ -371,7 +372,18 @@ kbd, .key {
   .features { grid-template-columns: 1fr; }
   .feature-stage { order: -1; min-height: 0; }
   .feature-phone { width: 240px; }
-  .steps, .tech { grid-template-columns: 1fr; }
+  /* How it works: the three steps become a swipeable row, with the next card peeking in */
+  .steps {
+    grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(84%, 360px); gap: 12px;
+    overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+    margin-inline: -24px; padding: 0 24px 4px; scroll-padding-inline: 24px; scrollbar-width: none;
+  }
+  .steps::-webkit-scrollbar { display: none; }
+  .step { scroll-snap-align: start; }
+  /* Wi-Fi / Bluetooth / iPhone notes become one compact list instead of three boxes */
+  .tech { grid-template-columns: 1fr; gap: 0; border: 1px solid var(--line); border-radius: var(--radius); }
+  .tech > div { border: 0; border-radius: 0; padding: 16px 20px; }
+  .tech > div + div { border-top: 1px solid var(--line); }
   .split { grid-template-columns: 1fr; gap: 48px; }
   .section { padding: 88px 0; }
 }
@@ -382,6 +394,11 @@ kbd, .key {
   .demo-hint { left: 50%; right: auto; bottom: 6%; margin-left: -2%; max-width: 50%; font-size: 12px; line-height: 1.35; }
   .btn-sm { display: none; }
   .downloads, .repos, .mini-grid, .contribute { grid-template-columns: 1fr; }
+  .step { padding: 20px 20px 0; }
+  .step h3 { font-size: 18px; margin: 16px 0 6px; }
+  .step-media { height: 220px; margin-top: 20px; }
+  .step-prefs img { width: 92%; }
+  .c-actions .btn { flex: 1 1 100%; }
   .footer-links { gap: 40px; }
   .hero { padding-top: 112px; }
   .film-play { padding: 8px 20px 8px 8px; font-size: 15px; }
